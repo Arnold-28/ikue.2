@@ -1,5 +1,3 @@
-import React from 'react';
-import Link from 'next/link';
 
 export default function Vision() {
     return (
@@ -8,7 +6,7 @@ export default function Vision() {
                 style={{ background: "linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('/School images/vision_mission.webp') center/cover no-repeat" }}>
                 <div className="container" data-aos="fade-up">
                     <h1>Vision & Mission</h1>
-                    <div className="breadcrumb"><Link href="/">Home</Link><span>/</span><span>Vision</span></div>
+                    <div className="breadcrumb"><a href="/">Home</a><span>/</span><span>Vision</span></div>
                 </div>
             </div>
 
@@ -71,8 +69,8 @@ export default function Vision() {
                     <h2>Ready to Join IKUE?</h2>
                     <p>Admissions open for 2026–27 academic year. Begin your journey today.</p>
                     <div className="hero-btns" style={{ justifyContent: 'center', marginTop: '30px' }}>
-                        <Link href="/admissions" className="btn btn-primary btn-large">Apply Now</Link>
-                        <Link href="/contact" className="btn btn-outline-white btn-large">Contact Us</Link>
+                        <a href="/admissions" className="btn btn-primary btn-large">Apply Now</a>
+                        <a href="/contact" className="btn btn-outline-white btn-large">Contact Us</a>
                     </div>
                 </div>
             </div>

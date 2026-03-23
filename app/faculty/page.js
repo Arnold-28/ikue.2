@@ -1,5 +1,3 @@
-import React from 'react';
-import Link from 'next/link';
 
 export default function Faculty() {
     return (
@@ -8,7 +6,7 @@ export default function Faculty() {
                 <div className="container">
                     <h1>Faculty</h1>
                     <div className="breadcrumb">
-                        <Link href="/">Home</Link><span>/</span><span>Faculty</span>
+                        <a href="/">Home</a><span>/</span><span>Faculty</span>
                     </div>
                 </div>
             </div>
@@ -20,7 +18,7 @@ export default function Faculty() {
                             <div className="section-label">IKUE International</div>
                             <h2 className="section-title">Faculty</h2>
                             <p style={{ color: 'var(--text-mid)', lineHeight: 1.8, marginBottom: '24px' }}>IKUE International School & PU College, Sindhanur — providing excellence in education since 2009. This section covers detailed information about our programs and initiatives.</p>
-                            <Link href="/contact" className="btn btn-primary">Contact Us for More Information</Link>
+                            <a href="/contact" className="btn btn-primary">Contact Us for More Information</a>
                         </div>
                         <div><div className="img-placeholder img-4-3" style={{ minHeight: '280px' }}><div className="emoji">🏫</div><span>IKUE International</span></div></div>
                     </div>
@@ -31,8 +29,8 @@ export default function Faculty() {
                     <h2>Ready to Join IKUE?</h2>
                     <p>Admissions open for 2026–27 academic year.</p>
                     <div className="btn-group">
-                        <Link href="/admissions" className="btn btn-leaf">Apply Now</Link>
-                        <Link href="/contact" className="btn btn-outline-white">Contact Us</Link>
+                        <a href="/admissions" className="btn btn-leaf">Apply Now</a>
+                        <a href="/contact" className="btn btn-outline-white">Contact Us</a>
                     </div>
                 </div>
             </div>

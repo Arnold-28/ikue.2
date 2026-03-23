@@ -1,5 +1,3 @@
-import React from 'react';
-import Link from 'next/link';
 
 export default function Management() {
     return (
@@ -8,7 +6,7 @@ export default function Management() {
                 style={{ background: "linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/School images/management_team.webp') center/cover no-repeat" }}>
                 <div className="container" data-aos="fade-up">
                     <h1>Our Management</h1>
-                    <div className="breadcrumb"><Link href="/">Home</Link><span>/</span><span>Management</span></div>
+                    <div className="breadcrumb"><a href="/">Home</a><span>/</span><span>Management</span></div>
                 </div>
             </div>
 
@@ -50,7 +48,7 @@ export default function Management() {
                     </div>
 
                     <div className="programs-grid" style={{ marginTop: '40px' }}>
-                        <Link href="/chairman" className="program-card" style={{ textAlign: 'center', padding: '40px', display: 'block', height: '100%' }}
+                        <a href="/chairman" className="program-card" style={{ textAlign: 'center', padding: '40px', display: 'block', height: '100%' }}
                             data-aos="fade-up">
                             <div className="student-avatar"
                                 style={{ width: '120px', height: '120px', margin: '0 auto 20px', overflow: 'hidden', border: '3px solid var(--maroon)', background: 'var(--maroon)' }}>
@@ -63,7 +61,7 @@ export default function Management() {
                                 style={{ display: 'block', marginTop: '15px', fontSize: '12px', fontWeight: 800, color: 'var(--maroon)', letterSpacing: '1px' }}>
                                 VIEW MESSAGE →
                             </span>
-                        </Link>
+                        </a>
                         <div className="program-card" style={{ textAlign: 'center', padding: '40px' }} data-aos="fade-up" data-aos-delay="100">
                             <div className="student-avatar"
                                 style={{ width: '100px', height: '100px', margin: '0 auto 20px', fontSize: '40px', background: 'var(--maroon)', color: 'white' }}>
@@ -87,8 +85,8 @@ export default function Management() {
                     <h2>Connect with Our Leadership</h2>
                     <p>We value transparency and open communication with our community.</p>
                     <div className="hero-btns" style={{ justifyContent: 'center', marginTop: '30px' }}>
-                        <Link href="/contact" className="btn btn-primary btn-large">Request a Meeting</Link>
-                        <Link href="/about" className="btn btn-outline-white btn-large">Learn More</Link>
+                        <a href="/contact" className="btn btn-primary btn-large">Request a Meeting</a>
+                        <a href="/about" className="btn btn-outline-white btn-large">Learn More</a>
                     </div>
                 </div>
             </div>

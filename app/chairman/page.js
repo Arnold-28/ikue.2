@@ -1,16 +1,14 @@
-import React from 'react';
-import Link from 'next/link';
 
 export default function Chairman() {
     return (
         <>
             <div className="page-hero"
-                style={{ background: "linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/School images/management_team.png') center/cover no-repeat" }}>
+                style={{ background: "linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/School images/management_team.webp') center/cover no-repeat" }}>
                 <div className="container" data-aos="fade-up">
                     <h1>Chairman's Message</h1>
                     <div className="breadcrumb">
-                        <Link href="/">Home</Link><span>/</span>
-                        <Link href="/management">Management</Link><span>/</span>
+                        <a href="/">Home</a><span>/</span>
+                        <a href="/management">Management</a><span>/</span>
                         <span>Chairman</span>
                     </div>
                 </div>
@@ -90,8 +88,8 @@ export default function Chairman() {
                     <h2>Connect with Us</h2>
                     <p>Discover how we are re-imagining education for a better future.</p>
                     <div className="hero-btns" style={{ justifyContent: 'center', marginTop: '30px' }}>
-                        <Link href="/admissions" className="btn btn-primary btn-large">Join IKUE</Link>
-                        <Link href="/contact" className="btn btn-outline-white btn-large">Contact Us</Link>
+                        <a href="/admissions" className="btn btn-primary btn-large">Join IKUE</a>
+                        <a href="/contact" className="btn btn-outline-white btn-large">Contact Us</a>
                     </div>
                 </div>
             </div>

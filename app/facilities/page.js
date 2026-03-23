@@ -1,7 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
-import Link from 'next/link';
+import { useState } from 'react';
 
 export default function Facilities() {
     const [activeTab, setActiveTab] = useState('academic-tab');
@@ -11,7 +10,7 @@ export default function Facilities() {
             <div className="page-hero">
                 <div className="container">
                     <h1>Campus Facilities</h1>
-                    <div className="breadcrumb"><Link href="/">Home</Link><span>/</span><span>Campus Facilities</span></div>
+                    <div className="breadcrumb"><a href="/">Home</a><span>/</span><span>Campus Facilities</span></div>
                 </div>
             </div>
 
@@ -315,8 +314,8 @@ export default function Facilities() {
                     <h2>Come See Our Campus for Yourself</h2>
                     <p>Schedule a free guided campus tour and meet our faculty and students.</p>
                     <div className="btn-group">
-                        <Link href="/contact" className="btn btn-leaf">Book a Campus Visit</Link>
-                        <Link href="/admissions" className="btn btn-outline-white">Apply for Admission</Link>
+                        <a href="/contact" className="btn btn-leaf">Book a Campus Visit</a>
+                        <a href="/admissions" className="btn btn-outline-white">Apply for Admission</a>
                     </div>
                 </div>
             </div>

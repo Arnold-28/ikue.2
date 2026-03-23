@@ -1,5 +1,3 @@
-import React from 'react';
-import Link from 'next/link';
 import Counter from '../../components/Counter';
 
 export const metadata = {
@@ -17,7 +15,7 @@ export default function About() {
                 <div className="container" data-aos="fade-up">
                     <h1>About IKUE International</h1>
                     <div className="breadcrumb">
-                        <Link href="/">Home</Link>
+                        <a href="/">Home</a>
                         <span>/</span>
                         <span>About Us</span>
                     </div>
@@ -103,7 +101,7 @@ export default function About() {
                         </div>
                         <div className="image-stack" data-aos="fade-right" style={{ height: '100%', padding: 0 }}>
                             <img
-                                src="/School images/students_joy.png"
+                                src="/School images/students_joy.webp"
                                 alt="IKUE Students"
                                 className="main-img"
                                 style={{ height: '100%', width: '100%', objectFit: 'cover', borderRadius: '20px' }}
@@ -224,8 +222,8 @@ export default function About() {
                     <h2>Experience IKUE Excellence Firsthand</h2>
                     <p>Admissions are now open for 2026–27. Schedule a campus visit today.</p>
                     <div className="hero-btns" style={{ justifyContent: 'center', marginTop: '30px' }}>
-                        <Link href="/admissions" className="btn btn-primary btn-large">Apply Now</Link>
-                        <Link href="/contact" className="btn btn-outline-white btn-large">Schedule a Visit</Link>
+                        <a href="/admissions" className="btn btn-primary btn-large">Apply Now</a>
+                        <a href="/contact" className="btn btn-outline-white btn-large">Schedule a Visit</a>
                     </div>
                 </div>
             </div>

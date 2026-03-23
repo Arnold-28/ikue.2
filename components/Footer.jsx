@@ -1,4 +1,3 @@
-import React from 'react';
 
 const Footer = () => {
     const currentYear = new Date().getFullYear();
@@ -32,7 +31,7 @@ const Footer = () => {
                                         <polygon fill="white" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" />
                                     </svg>
                                 </a>
-                                <a href="#" aria-label="Instagram">
+                                <a href="https://www.instagram.com/ikue_international_school/" aria-label="Instagram">
                                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                                         <rect x="2" y="2" width="20" height="20" rx="5" />
                                         <circle cx="12" cy="12" r="4" />

@@ -1,6 +1,3 @@
-import React from 'react';
-import Link from 'next/link';
-
 export const metadata = {
     title: 'ICSE School Academics | IKUE International School',
     description: 'Explore the world-class ICSE curriculum at IKUE International School, Sindhanur.',
@@ -16,7 +13,7 @@ export default function Academics() {
                 <div className="container" data-aos="fade-up">
                     <h1>ICSE School — Academics</h1>
                     <div className="breadcrumb">
-                        <Link href="/">Home</Link>
+                        <a href="/">Home</a>
                         <span>/</span>
                         <span>Academics</span>
                     </div>
@@ -38,7 +35,7 @@ export default function Academics() {
                                 child from their foundational years.
                             </p>
 
-                            <Link href="/admissions" className="btn btn-primary btn-large">Apply to ICSE School</Link>
+                            <a href="/admissions" className="btn btn-primary btn-large">Apply to ICSE School</a>
                         </div>
                         <div className="image-stack" data-aos="fade-left">
                             <img src="/School images/academics_lab.webp" alt="ICSE Academics" className="main-img" />
@@ -112,8 +109,8 @@ export default function Academics() {
                     <h2>Join IKUE — The Best ICSE School in Sindhanur</h2>
                     <p>Admissions open for all grades from LKG to Grade 10. Enroll your child today.</p>
                     <div className="hero-btns" style={{ justifyContent: 'center', marginTop: '30px' }}>
-                        <Link href="/admissions" className="btn btn-primary btn-large">Apply Now</Link>
-                        <Link href="/pu-college" className="btn btn-outline-white btn-large">View PU College</Link>
+                        <a href="/admissions" className="btn btn-primary btn-large">Apply Now</a>
+                        <a href="/pu-college" className="btn btn-outline-white btn-large">View PU College</a>
                     </div>
                 </div>
             </div>

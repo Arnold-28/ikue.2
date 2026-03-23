@@ -11,6 +11,7 @@
 body {
     color: rgb(var(--foreground-rgb));
     background: white;
+    overflow-x: hidden;
 }
 
 /* Mobile topbar marquee */

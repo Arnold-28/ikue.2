@@ -1,6 +1,3 @@
-import React from 'react';
-import Link from 'next/link';
-
 export default function Campus() {
     return (
         <>
@@ -8,7 +5,7 @@ export default function Campus() {
                 style={{ background: "linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/School images/campus_facilities.png') center/cover no-repeat" }}>
                 <div className="container" data-aos="fade-up">
                     <h1>Our Campus</h1>
-                    <div className="breadcrumb"><Link href="/">Home</Link><span>/</span><span>Campus</span></div>
+                    <div className="breadcrumb"><a href="/">Home</a><span>/</span><span>Campus</span></div>
                 </div>
             </div>
 
@@ -73,7 +70,7 @@ export default function Campus() {
                             </div>
                         </div>
                         <div className="program-card" data-aos="fade-up" data-aos-delay="200">
-                            <div className="card-img-wrap" style={{ height: '180px' }}><img src="/School images/academics_lab.png" alt="Lab" /></div>
+                            <div className="card-img-wrap" style={{ height: '180px' }}><img src="/School images/academics_lab.webp" alt="Lab" /></div>
                             <div className="card-content">
                                 <h3>Advanced Labs</h3>
                                 <p>Hands-on learning environments for Physics, Chemistry, and Biology consistent with ICSE/PU standards.</p>
@@ -88,8 +85,8 @@ export default function Campus() {
                     <h2>Take a Physical Tour</h2>
                     <p>We invite you to experience the atmosphere of IKUE International in person.</p>
                     <div className="hero-btns" style={{ justifyContent: 'center', marginTop: '30px' }}>
-                        <Link href="/contact" className="btn btn-primary btn-large">Schedule a Visit</Link>
-                        <Link href="/admissions" className="btn btn-outline-white btn-large">Apply Now</Link>
+                        <a href="/contact" className="btn btn-primary btn-large">Schedule a Visit</a>
+                        <a href="/admissions" className="btn btn-outline-white btn-large">Apply Now</a>
                     </div>
                 </div>
             </div>

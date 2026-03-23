@@ -1,16 +1,35 @@
 'use client';
 
-import React, { useState } from 'react';
-import Link from 'next/link';
+import { useState } from 'react';
 
 export default function Admissions() {
     const [formSubmitted, setFormSubmitted] = useState(false);
 
-    const handleSubmit = (e) => {
-        e.preventDefault();
-        // Simulate form submission
-        setFormSubmitted(true);
-    };
+    const handleSubmit = async (e) => {
+    e.preventDefault();
+
+    const formData = new FormData(e.target);
+
+    try {
+        const response = await fetch("/api/submit_enquiry.php", {
+            method: "POST",
+            body: formData,
+        });
+
+        const data = await response.json();
+
+        if (data.status === "success") {
+            setFormSubmitted(true);
+            e.target.reset();
+            alert("Form submitted Successfully!");
+        } else {
+            alert(data.message);
+        }
+    } catch (error) {
+        console.error(error);
+        alert("Something went wrong!");
+    }
+};
 
     return (
         <>
@@ -26,7 +45,7 @@ export default function Admissions() {
                     <p className="page-hero__text">Join the top-rated ICSE school in Sindhanur. We offer a holistic environment where technology meets tradition to build global leaders.</p>
                     <div className="page-hero__btns">
                         <a href="#enquiry-form" className="btn btn-primary btn-large">Apply Now</a>
-                        <Link href="/about" className="btn btn-outline-white btn-large">Our Philosophy</Link>
+                        <a href="/about" className="btn btn-outline-white btn-large">Our Philosophy</a>
                     </div>
                 </div>
             </div>
@@ -139,7 +158,7 @@ export default function Admissions() {
                                 session. Secure your child's spot before the slots fill up.</p>
                         </div>
                         <div className="right">
-                            <Link href="/contact" className="btn btn-outline-dark">Contact Admissions</Link>
+                            <a href="/contact" className="btn btn-outline-dark">Contact Admissions</a>
                         </div>
                     </div>
 

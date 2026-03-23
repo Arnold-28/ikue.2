@@ -1,7 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
-import Link from 'next/link';
+import { useState } from 'react';
 import Counter from '../../components/Counter';
 
 export default function PUCollege() {
@@ -20,9 +19,9 @@ export default function PUCollege() {
                 <div className="container" data-aos="fade-up">
                     <h1>PU College — Science Streams</h1>
                     <div className="breadcrumb">
-                        <Link href="/">Home</Link>
+                        <a href="/">Home</a>
                         <span>/</span>
-                        <Link href="/academics">Academics</Link>
+                        <a href="/academics">Academics</a>
                         <span>/</span>
                         <span>PU College</span>
                     </div>
@@ -46,7 +45,7 @@ export default function PUCollege() {
                                 Medicine.
                             </p>
                             <div className="about-features" style={{ marginTop: '30px' }}>
-                                <Link href="/admissions" className="btn btn-primary btn-large">Apply to PU College</Link>
+                                <a href="/admissions" className="btn btn-primary btn-large">Apply to PU College</a>
                             </div>
                         </div>
                         <div className="image-stack" data-aos="fade-left">
@@ -113,7 +112,7 @@ export default function PUCollege() {
                                         <span className="badge" style={{ background: '#e6f4ea', color: '#005a30' }}>KCET</span>
                                     </div>
                                 </div>
-                                <Link href="/admissions" className="btn btn-primary btn-large" style={{ marginTop: '40px', width: '100%' }}>Apply for PCMB</Link>
+                                <a href="/admissions" className="btn btn-primary btn-large" style={{ marginTop: '40px', width: '100%' }}>Apply for PCMB</a>
                             </div>
                         </div>
 
@@ -133,7 +132,7 @@ export default function PUCollege() {
                                         <span className="badge" style={{ background: '#e8f0fe', color: '#003a7a' }}>COMEDK</span>
                                     </div>
                                 </div>
-                                <Link href="/admissions" className="btn btn-primary btn-large" style={{ marginTop: '40px', width: '100%' }}>Apply for PCMC</Link>
+                                <a href="/admissions" className="btn btn-primary btn-large" style={{ marginTop: '40px', width: '100%' }}>Apply for PCMC</a>
                             </div>
                         </div>
                     </div>
@@ -235,8 +234,8 @@ export default function PUCollege() {
                     <h2>Secure Your Seat in PU College 2026–27</h2>
                     <p>Applications are now open for PCMB and PCMC streams. Limited seats available.</p>
                     <div className="hero-btns" style={{ justifyContent: 'center', marginTop: '30px' }}>
-                        <Link href="/admissions" className="btn btn-primary btn-large">Apply Now Today</Link>
-                        <Link href="/contact" className="btn btn-outline-white btn-large">Enquire Now</Link>
+                        <a href="/admissions" className="btn btn-primary btn-large">Apply Now Today</a>
+                        <a href="/contact" className="btn btn-outline-white btn-large">Enquire Now</a>
                     </div>
                 </div>
             </div>

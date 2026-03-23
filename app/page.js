@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import Counter from '../components/Counter';
 
 export default function Home() {
@@ -7,7 +6,7 @@ export default function Home() {
             {/* HERO SECTION */}
             <section className="home-hero">
                 <video autoPlay loop muted playsInline className="hero-video">
-                    <source src="/School images/Hero page Banner Video .mp4" type="video/mp4" />
+                    <source src="/videos/hero_video.mp4" type="video/mp4" />
                 </video>
                 <div className="hero-overlay"></div>
                 <div className="container hero-container">
@@ -18,8 +17,8 @@ export default function Home() {
                             ICSE School & PU Science College, Sindhanur.
                         </p>
                         <div className="hero-btns">
-                            <Link href="/admissions" className="btn btn-primary btn-large">Apply Now</Link>
-                            <Link href="/academics" className="btn btn-outline-white btn-large">Explore Programs &gt;</Link>
+                            <a href="/admissions" className="btn btn-primary btn-large">Apply Now</a>
+                            <a href="/academics" className="btn btn-outline-white btn-large">Explore Programs &gt;</a>
                         </div>
                     </div>
                 </div>
@@ -46,7 +45,7 @@ export default function Home() {
                                 <div className="feat-item"><strong>ICSE</strong> Affiliated</div>
                                 <div className="feat-item"><strong>NEET/JEE</strong> Integrated</div>
                             </div>
-                            <Link href="/about" className="btn btn-outline">View More</Link>
+                            <a href="/about" className="btn btn-outline">View More</a>
                         </div>
                         <div className="about-image" data-aos="fade-left">
                             <div className="image-single">
@@ -74,7 +73,7 @@ export default function Home() {
                             <div className="card-content">
                                 <h3>Primary School (ICSE)</h3>
                                 <p>LKG to Grade 5. Conceptual learning foundations with global standards.</p>
-                                <Link href="/academics" className="btn-text">Explore Program →</Link>
+                                <a href="/academics" className="btn-text">Explore Program →</a>
                             </div>
                         </div>
 
@@ -85,7 +84,7 @@ export default function Home() {
                             <div className="card-content">
                                 <h3>High School (ICSE)</h3>
                                 <p>Grade 6 to 10. Rigorous academic framework for board excellence.</p>
-                                <Link href="/academics" className="btn-text">Explore Program →</Link>
+                                <a href="/academics" className="btn-text">Explore Program →</a>
                             </div>
                         </div>
 
@@ -96,7 +95,7 @@ export default function Home() {
                             <div className="card-content">
                                 <h3>PU Science College</h3>
                                 <p>Integrated Coaching for NEET, JEE, and CET with PCMB/PCMC streams.</p>
-                                <Link href="/pu-college" className="btn-text">Explore Program →</Link>
+                                <a href="/pu-college" className="btn-text">Explore Program →</a>
                             </div>
                         </div>
                     </div>

@@ -1,7 +1,6 @@
 'use client';
 
-import React, { useState, useRef } from 'react';
-import Link from 'next/link';
+import { useState, useRef } from 'react';
 
 const photoGallery = [
     { src: "/school event/1.webp", alt: "School Event" },
@@ -78,7 +77,7 @@ export default function Gallery() {
                 <div className="container" data-aos="fade-up">
                     <h1>Gallery</h1>
                     <div className="breadcrumb">
-                        <Link href="/">Home</Link>
+                        <a href="/">Home</a>
                         <span>/</span>
                         <span>Gallery</span>
                     </div>
